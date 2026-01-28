@@ -14,7 +14,7 @@ A dynamic quiz application designed to demonstrate mastery of **Object-Oriented 
 
 ## 💻 How to Run
 1. Clone the repository.
-2. Run the script: `python quiz_app.py`
+2. Run the script: `python Quiz.py`
 3. Answer the questions by typing the exact option (case-sensitive).
 
 ---
